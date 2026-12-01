@@ -1,0 +1,6 @@
+{
+  "name": "针脚即代码：麻柳像素非遗工坊",
+  "description": "第一届蜀道非遗 IP 设计大赛数字创意交互作品：以四川广元朝天区国家级非遗麻柳刺绣为内核，探索传统数纱挑花与当代数字像素的跨时空对话。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

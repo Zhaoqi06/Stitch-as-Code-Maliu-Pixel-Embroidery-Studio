@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
+  --font-sans: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --color-linen: #F5EFE4;
+  --color-linen-weave: #E8DEC8;
+  --color-ink: #1E1C1A;
+  --color-cinnabar: #B83B2A;
+  --color-indigo-dye: #2B4C6F;
+  --color-amber-silk: #C88A2E;
+  --color-bamboo: #3E6B52;
+  --color-rosy: #D46A7E;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #23201D;
+    color: #1E1C1A;
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Woven linen warp & weft subtle fabric texture */
+.linen-surface {
+  background-color: #F5EFE4;
+  background-image:
+    linear-gradient(to right, rgba(160, 140, 110, 0.085) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(160, 140, 110, 0.085) 1px, transparent 1px),
+    radial-gradient(rgba(120, 100, 72, 0.05) 0.5px, transparent 0.5px);
+  background-size: 8px 8px, 8px 8px, 4px 4px;
+}
+
+/* Warm charcoal outer backdrop for desktop mobile-frame presentation */
+.desktop-stage-bg {
+  background-color: #262320;
+  background-image:
+    radial-gradient(circle at 50% 20%, rgba(232, 222, 200, 0.07) 0%, transparent 62%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+  background-size: 100% 100%, 24px 24px, 24px 24px;
+}
+
+/* Subtle seal stamp styling */
+.seal-mark {
+  font-family: var(--font-serif);
+  border: 1.5px solid #B83B2A;
+  color: #B83B2A;
+  line-height: 1;
+}
+
+/* Hide scrollbars while preserving smooth scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
